@@ -61,7 +61,7 @@ system = (
 
 system.train()
 print(system.metrics)
-print(system.diagnose_with_details([[45, 38.5, 1, 8, 1, 1]]))
+print(system.diagnose_with_details([[45, 38.5, 1, 1, 1, 1]]))
 ```
 
 ## Role du Builder
