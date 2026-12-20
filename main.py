@@ -38,10 +38,12 @@ def main():
     print("Matrice de confusion :", system.metrics["confusion_matrix"])
 
     # 3. Diagnostiquer des patients (donnees brutes)
+    # Ordre : age, temperature, toux, fatigue, mal_de_gorge, congestion
+    # Les valeurs binaires sont 0 ou 1, comme dans le dataset.
     print("\nDIAGNOSTIC DE NOUVEAUX PATIENTS")
     patients = [
-        [45, 38.5, 1, 8, 1, 1],
-        [25, 37.0, 0, 2, 0, 0]
+        [45, 38.5, 1, 1, 1, 1],
+        [25, 37.0, 0, 0, 0, 0]
     ]
     for patient in patients:
         details = system.diagnose_with_details([patient])
